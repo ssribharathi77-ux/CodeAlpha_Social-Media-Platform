@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#312e81"/>
+      <stop offset="38%" stop-color="#9d174d"/>
+      <stop offset="68%" stop-color="#ea580c"/>
+      <stop offset="100%" stop-color="#fde68a"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fffbeb" stop-opacity="1"/>
+      <stop offset="45%" stop-color="#fde68a" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#fb923c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="m1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#581c87" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#311b52"/>
+    </linearGradient>
+    <linearGradient id="m2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#sky)"/>
+  <!-- Subtle stars -->
+  <circle cx="140" cy="68" r="2" fill="#fff" opacity="0.65"/>
+  <circle cx="280" cy="48" r="1.5" fill="#fff" opacity="0.5"/>
+  <circle cx="420" cy="90" r="2" fill="#fff" opacity="0.4"/>
+  <circle cx="710" cy="60" r="2" fill="#fff" opacity="0.65"/>
+  <circle cx="840" cy="110" r="1.5" fill="#fff" opacity="0.55"/>
+  <circle cx="620" cy="128" r="1.2" fill="#fff" opacity="0.45"/>
+
+  <!-- Sun glow -->
+  <circle cx="510" cy="308" r="150" fill="url(#sun)"/>
+  <circle cx="510" cy="308" r="56" fill="#fffbeb"/>
+
+  <!-- Clouds -->
+  <ellipse cx="260" cy="240" rx="140" ry="18" fill="#fdba74" opacity="0.32"/>
+  <ellipse cx="740" cy="220" rx="155" ry="20" fill="#fed7aa" opacity="0.28"/>
+
+  <!-- Far ridge -->
+  <path d="M0 365 L120 295 L250 340 L395 255 L525 322 L660 245 L805 315 L960 270 L960 540 L0 540 Z" fill="#9a3412" opacity="0.42"/>
+  <!-- Mid ridge -->
+  <path d="M0 400 L175 318 L315 378 L465 305 L615 372 L765 298 L960 368 L960 540 L0 540 Z" fill="url(#m1)"/>
+  <!-- Mist layer -->
+  <rect x="0" y="388" width="960" height="44" fill="#fde68a" opacity="0.16"/>
+  <!-- Foreground ridge -->
+  <path d="M0 455 L140 390 L285 438 L445 385 L620 442 L795 375 L960 432 L960 540 L0 540 Z" fill="url(#m2)"/>
+</svg>

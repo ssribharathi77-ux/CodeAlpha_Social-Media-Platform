@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eef2ff"/>
+      <stop offset="50%" stop-color="#e0e7ff"/>
+      <stop offset="100%" stop-color="#f5f3ff"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#312e81" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <circle cx="820" cy="110" r="140" fill="#c7d2fe" opacity="0.45"/>
+  <circle cx="130" cy="460" r="170" fill="#ddd6fe" opacity="0.5"/>
+
+  <g filter="url(#shadow)">
+    <rect x="110" y="76" width="740" height="388" rx="28" fill="#ffffff"/>
+  </g>
+  <!-- Top bar -->
+  <rect x="110" y="76" width="740" height="56" rx="28" fill="#f8fafc"/>
+  <rect x="110" y="108" width="740" height="24" fill="#f8fafc"/>
+  <circle cx="148" cy="104" r="7" fill="#fb7185"/>
+  <circle cx="172" cy="104" r="7" fill="#fbbf24"/>
+  <circle cx="196" cy="104" r="7" fill="#34d399"/>
+  <rect x="330" y="94" width="300" height="20" rx="10" fill="#e2e8f0"/>
+
+  <!-- Left nav rail -->
+  <rect x="142" y="160" width="124" height="16" rx="8" fill="#e0e7ff"/>
+  <rect x="142" y="192" width="96" height="14" rx="7" fill="#f1f5f9"/>
+  <rect x="142" y="220" width="108" height="14" rx="7" fill="#f1f5f9"/>
+  <rect x="142" y="248" width="84" height="14" rx="7" fill="#f1f5f9"/>
+  <rect x="142" y="380" width="120" height="44" rx="14" fill="url(#cardGrad)"/>
+
+  <!-- Center feed -->
+  <rect x="304" y="156" width="320" height="128" rx="18" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  <circle cx="336" cy="188" r="16" fill="#4f46e5"/>
+  <rect x="364" y="176" width="110" height="11" rx="5.5" fill="#1e293b"/>
+  <rect x="364" y="194" width="72" height="8" rx="4" fill="#94a3b8"/>
+  <rect x="322" y="222" width="276" height="10" rx="5" fill="#cbd5e1"/>
+  <rect x="322" y="242" width="220" height="10" rx="5" fill="#e2e8f0"/>
+
+  <rect x="304" y="302" width="320" height="130" rx="18" fill="url(#cardGrad)"/>
+  <circle cx="342" cy="340" r="16" fill="#ffffff" opacity="0.25"/>
+  <rect x="370" y="328" width="140" height="12" rx="6" fill="#ffffff" opacity="0.9"/>
+  <rect x="370" y="348" width="86" height="9" rx="4.5" fill="#ffffff" opacity="0.55"/>
+  <rect x="326" y="382" width="268" height="10" rx="5" fill="#ffffff" opacity="0.45"/>
+  <rect x="326" y="402" width="180" height="10" rx="5" fill="#ffffff" opacity="0.3"/>
+
+  <!-- Right sidebar -->
+  <rect x="656" y="156" width="162" height="114" rx="18" fill="#f8fafc"/>
+  <rect x="676" y="178" width="90" height="10" rx="5" fill="#334155"/>
+  <rect x="676" y="202" width="122" height="12" rx="6" fill="#e0e7ff"/>
+  <rect x="676" y="226" width="102" height="12" rx="6" fill="#ede9fe"/>
+  <rect x="676" y="250" width="80" height="12" rx="6" fill="#fce7f3"/>
+
+  <rect x="656" y="288" width="162" height="144" rx="18" fill="#f8fafc"/>
+  <circle cx="690" cy="326" r="14" fill="#0d9488"/>
+  <rect x="714" y="317" width="76" height="9" rx="4.5" fill="#334155"/>
+  <rect x="714" y="331" width="52" height="7" rx="3.5" fill="#94a3b8"/>
+  <circle cx="690" cy="368" r="14" fill="#ea580c"/>
+  <rect x="714" y="359" width="72" height="9" rx="4.5" fill="#334155"/>
+  <rect x="714" y="373" width="48" height="7" rx="3.5" fill="#94a3b8"/>
+  <circle cx="690" cy="408" r="14" fill="#db2777"/>
+  <rect x="714" y="399" width="66" height="9" rx="4.5" fill="#334155"/>
+  <rect x="714" y="413" width="54" height="7" rx="3.5" fill="#94a3b8"/>
+</svg>
